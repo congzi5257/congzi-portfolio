@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>丛利 Congzi · 个人作品集</title>
+<meta name="description" content="丛利（丛子）——南墙乐队创始人、拾音纪主理人、建工技术标专家、AI 工作台玩家。作品与项目集。">
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1d212b; --line:#2a2f3a;
+    --text:#e8eaf0; --muted:#9aa1b0; --accent:#e0b36a; --accent2:#6fb3a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:700;letter-spacing:1px}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px;color:var(--muted)}
+  nav ul a:hover{color:var(--accent)}
+
+  /* hero */
+  header{padding:96px 0 72px;text-align:center;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(224,179,106,.10),transparent)}
+  .avatar{width:96px;height:96px;border-radius:50%;background:var(--panel2);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;font-size:40px;margin:0 auto 20px}
+  h1{font-size:38px;letter-spacing:2px}
+  h1 small{font-size:16px;color:var(--muted);font-weight:400;letter-spacing:4px;margin-left:10px}
+  .tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .tag{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 16px;font-size:14px;color:var(--muted)}
+  .tag b{color:var(--text);font-weight:600}
+  .intro{max-width:640px;margin:22px auto 0;color:var(--muted);font-size:15px}
+
+  /* sections */
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;margin-bottom:8px}
+  h2::before{content:"§ ";color:var(--accent)}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .card .k{font-size:12px;color:var(--accent);letter-spacing:2px;margin-bottom:8px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:14px}
+  .card .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:12px;color:var(--accent2);border:1px solid rgba(111,179,168,.35);border-radius:6px;padding:2px 10px}
+
+  /* timeline */
+  .tl{border-left:2px solid var(--line);margin-left:8px;padding-left:24px}
+  .tl .item{position:relative;margin-bottom:26px}
+  .tl .item::before{content:"";position:absolute;left:-31px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+  .tl .yr{font-size:13px;color:var(--accent);letter-spacing:1px}
+  .tl h3{font-size:17px}
+  .tl p{color:var(--muted);font-size:14px}
+
+  /* contact */
+  .contact a.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 22px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14px;transition:.2s}
+  .contact a.btn:hover{border-color:var(--accent);color:var(--accent)}
+  footer{padding:32px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+  @media (max-width:640px){h1{font-size:28px}nav ul{gap:12px;font-size:12px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">丛子<span>Congzi</span></div>
+    <ul>
+      <li><a href="#works">作品</a></li>
+      <li><a href="#build">建工</a></li>
+      <li><a href="#ai">AI</a></li>
+      <li><a href="#writing">内容</a></li>
+      <li><a href="#path">履历</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="avatar">🎵</div>
+    <h1>丛利<small>CONGZI</small></h1>
+    <div class="tags">
+      <div class="tag"><b>南墙乐队</b> 创始人</div>
+      <div class="tag"><b>拾音纪</b> 厂牌主理人</div>
+      <div class="tag">建工<b>技术标</b>专家</div>
+      <div class="tag"><b>AI 工作台</b>玩家</div>
+    </div>
+    <p class="intro">白天做工程、写标书，晚上做音乐、写故事。用 AI 把两条赛道都流水线化——这里是我的作品与项目集。</p>
+  </div>
+</header>
+
+<section id="works">
+  <div class="wrap">
+    <h2>音乐作品</h2>
+    <p class="sub">南墙乐队 · 拾音纪厂牌</p>
+    <div class="grid">
+      <div class="card">
+        <div class="k">SINGLE</div>
+        <h3>《不退》</h3>
+        <p>已全网上线：汽水音乐、QQ音乐/酷狗/酷我（腾讯音乐）、网易云音乐。已完成签约与实名，开放平台入驻中。</p>
+        <div class="meta"><span class="chip">汽水音乐</span><span class="chip">腾讯音乐</span><span class="chip">网易云</span></div>
+      </div>
+      <div class="card">
+        <div class="k">LABEL</div>
+        <h3>拾音纪</h3>
+        <p>独立音乐厂牌，覆盖创作、发行与内容运营。音乐即生活的不确定性里，唯一确定的那件事。</p>
+        <div class="meta"><span class="chip">厂牌运营</span><span class="chip">音乐发行</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="build">
+  <div class="wrap">
+    <h2>建工与标书</h2>
+    <p class="sub">十几年一线经验 × AI 流水线</p>
+    <div class="grid">
+      <div class="card">
+        <div class="k">EXPERT TEAM</div>
+        <h3>技术标编制专家团</h3>
+        <p>6 角色 × 6 技能的全流程专家团：招标解读 → 施工组织设计 → CAD 平面布置 → 进度计划 → 成册排版 → 质检评审，一条流水线产出可投递技术标。已上架 WorkBuddy 开放平台。</p>
+        <div class="meta"><span class="chip">已上架</span><span class="chip">买断 79 元</span></div>
+      </div>
+      <div class="card">
+        <div class="k">SKILLS</div>
+        <h3>CAD 出图 & 进度计划技能</h3>
+        <p>construction-cad-plot（CAD 平面布置图，无 AutoCAD 自动降级 matplotlib 直渲）、construction-schedule-mpp（WBS 分解 + MSPDI XML 进度文件 + 横道图）。</p>
+        <div class="meta"><span class="chip">WorkBuddy 技能</span></div>
+      </div>
+      <div class="card">
+        <div class="k">CASE</div>
+        <h3>实施版施组总纲能力包</h3>
+        <p>中标之后拿来「报审、照着干」的执行文件体系：GB/T 50502 十五章骨架、三级滚动计划、劳动力曲线、质检三道门。海港城项目预演收口全绿。</p>
+        <div class="meta"><span class="chip">GB/T 50502</span><span class="chip">实战验证</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>AI 项目</h2>
+    <p class="sub">一人公司操作系统</p>
+    <div class="grid">
+      <div class="card">
+        <div class="k">PLATFORM</div>
+        <h3>OPC-OS · 一人 AI 工作台</h3>
+        <p>FastAPI + Next.js + PostgreSQL 的个人操作系统，把项目、财务、内容、音乐全部装进一条 Agent 链路。已部署上线。</p>
+        <div class="meta"><span class="chip"><a href="https://opc-os.online" target="_blank">opc-os.online ↗</a></span></div>
+      </div>
+      <div class="card">
+        <div class="k">AGENT</div>
+        <h3>PM-AI 建工管家</h3>
+        <p>建工项目管理 Agent：M4 驾驶舱已交付，M5 只读 Agent 开发中。严格执行「AI 不可直写台账，必须经审批链」。</p>
+        <div class="meta"><span class="chip">FastAPI</span><span class="chip">公网 API</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap">
+    <h2>内容创作</h2>
+    <p class="sub">拾书斋 · 拾财经 · 拾音纪 品牌矩阵</p>
+    <div class="grid">
+      <div class="card">
+        <div class="k">VIDEO</div>
+        <h3>竖版读书视频系列</h3>
+        <p>Remotion 程序化生成，50 集系列已完成 46 集。自制音画同步门禁：90 句漂移 ≤250ms，AI 剪辑里少有的硬标准。</p>
+        <div class="meta"><span class="chip">Remotion</span><span class="chip">46/50</span></div>
+      </div>
+      <div class="card">
+        <div class="k">NOVEL</div>
+        <h3>《大唐女账房：开元疑案录》</h3>
+        <p>七猫女频连载，古代账房 + 悬疑探案。长期规划两部共 200 万字，持续更新中。</p>
+        <div class="meta"><span class="chip">七猫</span><span class="chip">连载中</span></div>
+      </div>
+      <div class="card">
+        <div class="k">MEDIA</div>
+        <h3>公众号矩阵</h3>
+        <p>拾书斋（读书）、拾财经（财报深度流程化解读）、拾音纪（音乐内容），以及儿童绘本 IP 化探索。</p>
+        <div class="meta"><span class="chip">公众号</span><span class="chip">公版书 IP</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <h2>履历</h2>
+    <p class="sub">从工地到录音棚，再到 Agent</p>
+    <div class="tl">
+      <div class="item"><div class="yr">建工线</div><h3>装修与建工行业技术标编制专家</h3><p>沉定 CAD 平面布置出图、施工进度计划、技术标全流程编制，从应答文件做到实施版施组，形成可交付的完整方法论。</p></div>
+      <div class="item"><div class="yr">音乐线</div><h3>南墙乐队创始人 / 拾音纪主理人</h3><p>创作与发行并行，《不退》全网上线，厂牌化运营推进中。</p></div>
+      <div class="item"><div class="yr">AI 线</div><h3>一人公司实践者</h3><p>OPC-OS、PM-AI、专家团、技能商店——用 Agent 把一人公司跑成一条流水线。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>联系</h2>
+    <p class="sub">合作、标书咨询、音乐与内容，都可以聊</p>
+    <a class="btn" href="https://opc-os.online" target="_blank">OPC-OS 工作台 ↗</a>
+    <a class="btn" href="mailto:congzi5257@users.noreply.github.com">邮件</a>
+    <a class="btn" href="https://github.com/congzi5257" target="_blank">GitHub ↗</a>
+  </div>
+</section>
+
+<footer>© 2026 丛利 Congzi · 南墙乐队 / 拾音纪 · 大连 × 上海</footer>
+
+</body>
+</html>
